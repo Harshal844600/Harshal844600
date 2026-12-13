@@ -2,41 +2,6 @@
   "username": "Harshal844600",
   "days": [
     {
-      "date": "2025-12-07",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-09",
-      "level": 1,
-      "count": 2
-    },
-    {
-      "date": "2025-12-10",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": 0
-    },
-    {
       "date": "2025-12-14",
       "level": 0,
       "count": 0
@@ -1853,22 +1818,27 @@
     },
     {
       "date": "2026-12-12",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-13",
+      "level": 1,
+      "count": 2
     }
   ],
   "stats": {
-    "total": 709,
-    "current_streak": 59,
-    "longest_streak": 59,
+    "total": 707,
+    "current_streak": 61,
+    "longest_streak": 61,
     "best_day": {
       "date": "2026-07-25",
       "count": 25
     },
-    "active_days": 184,
-    "busiest_weekday": "Monday",
+    "active_days": 183,
+    "busiest_weekday": "Sunday",
     "monthly": {
-      "2025-12": 15,
+      "2025-12": 10,
       "2026-01": 30,
       "2026-02": 27,
       "2026-03": 6,
@@ -1880,11 +1850,11 @@
       "2026-09": 133,
       "2026-10": 82,
       "2026-11": 55,
-      "2026-12": 31
+      "2026-12": 34
     },
     "range": [
-      "2025-12-07",
-      "2026-12-12"
+      "2025-12-14",
+      "2026-12-13"
     ]
   }
 }
