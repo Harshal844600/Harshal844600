@@ -1,15 +1,16 @@
 {
   "name": "Harshal Vidhate",
   "created_at": "2023-10-05T09:10:44Z",
-  "public_repos": 19,
+  "public_repos": 20,
   "followers": 3,
   "stars": 0,
   "languages": {
-    "JavaScript": 27704831,
-    "TypeScript": 2842035,
+    "JavaScript": 27714295,
+    "TypeScript": 3632593,
     "HTML": 1059857,
-    "CSS": 100001,
+    "CSS": 102716,
     "Python": 75995,
-    "PLpgSQL": 39606
+    "PLpgSQL": 73197,
+    "Dockerfile": 1025
   }
 }
